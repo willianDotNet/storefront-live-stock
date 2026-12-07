@@ -1,0 +1,93 @@
+{
+  "stores": [
+    {
+      "code": "PRISMA-CENTRO",
+      "name": "Loja Prisma Centro",
+      "city": "São Paulo"
+    },
+    {
+      "code": "PRISMA-PAULISTA",
+      "name": "Loja Prisma Paulista",
+      "city": "São Paulo"
+    },
+    {
+      "code": "PRISMA-PINHEIROS",
+      "name": "Loja Prisma Pinheiros",
+      "city": "São Paulo"
+    }
+  ],
+  "stocks": [
+    {
+      "sku": "NB-PRISMA-14",
+      "productName": "Notebook PrismaBook 14\" i7 16GB",
+      "category": "Notebooks",
+      "storeCode": "PRISMA-CENTRO",
+      "price": 5499.00,
+      "physicalQuantity": 8
+    },
+    {
+      "sku": "NB-PRISMA-14",
+      "productName": "Notebook PrismaBook 14\" i7 16GB",
+      "category": "Notebooks",
+      "storeCode": "PRISMA-PAULISTA",
+      "price": 5499.00,
+      "physicalQuantity": 3
+    },
+    {
+      "sku": "MON-PRISMA-27",
+      "productName": "Monitor PrismaView 27\" 4K IPS",
+      "category": "Monitores",
+      "storeCode": "PRISMA-CENTRO",
+      "price": 2299.00,
+      "physicalQuantity": 12
+    },
+    {
+      "sku": "MON-PRISMA-27",
+      "productName": "Monitor PrismaView 27\" 4K IPS",
+      "category": "Monitores",
+      "storeCode": "PRISMA-PINHEIROS",
+      "price": 2299.00,
+      "physicalQuantity": 5
+    },
+    {
+      "sku": "TEC-MEC-RGB",
+      "productName": "Teclado Mecânico PrismaKey TKL",
+      "category": "Periféricos",
+      "storeCode": "PRISMA-CENTRO",
+      "price": 489.90,
+      "physicalQuantity": 15
+    },
+    {
+      "sku": "TEC-MEC-RGB",
+      "productName": "Teclado Mecânico PrismaKey TKL",
+      "category": "Periféricos",
+      "storeCode": "PRISMA-PAULISTA",
+      "price": 489.90,
+      "physicalQuantity": 6
+    },
+    {
+      "sku": "FONE-ANC-PRO",
+      "productName": "Headset PrismaSound ANC Pro",
+      "category": "Áudio",
+      "storeCode": "PRISMA-PAULISTA",
+      "price": 899.00,
+      "physicalQuantity": 4
+    },
+    {
+      "sku": "FONE-ANC-PRO",
+      "productName": "Headset PrismaSound ANC Pro",
+      "category": "Áudio",
+      "storeCode": "PRISMA-PINHEIROS",
+      "price": 899.00,
+      "physicalQuantity": 9
+    },
+    {
+      "sku": "CAM-4K-STREAM",
+      "productName": "Webcam PrismaCam 4K HDR",
+      "category": "Periféricos",
+      "storeCode": "PRISMA-PINHEIROS",
+      "price": 649.00,
+      "physicalQuantity": 2
+    }
+  ]
+}
